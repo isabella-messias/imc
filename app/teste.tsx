@@ -1,0 +1,7 @@
+
+
+export function HelloWave() {
+  return (
+    <></>
+  );
+}
